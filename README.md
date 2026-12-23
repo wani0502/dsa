@@ -376,6 +376,7 @@
 | [0621-task-scheduler](https://github.com/wani0502/dsa/tree/master/0621-task-scheduler) |
 | [0628-maximum-product-of-three-numbers](https://github.com/wani0502/dsa/tree/master/0628-maximum-product-of-three-numbers) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/wani0502/dsa/tree/master/0673-number-of-longest-increasing-subsequence) |
+| [0704-binary-search](https://github.com/wani0502/dsa/tree/master/0704-binary-search) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/wani0502/dsa/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0721-accounts-merge](https://github.com/wani0502/dsa/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/wani0502/dsa/tree/master/0733-flood-fill) |
@@ -448,6 +449,7 @@
 | [0300-longest-increasing-subsequence](https://github.com/wani0502/dsa/tree/master/0300-longest-increasing-subsequence) |
 | [0410-split-array-largest-sum](https://github.com/wani0502/dsa/tree/master/0410-split-array-largest-sum) |
 | [0493-reverse-pairs](https://github.com/wani0502/dsa/tree/master/0493-reverse-pairs) |
+| [0704-binary-search](https://github.com/wani0502/dsa/tree/master/0704-binary-search) |
 | [0778-swim-in-rising-water](https://github.com/wani0502/dsa/tree/master/0778-swim-in-rising-water) |
 | [0875-koko-eating-bananas](https://github.com/wani0502/dsa/tree/master/0875-koko-eating-bananas) |
 | [1004-max-consecutive-ones-iii](https://github.com/wani0502/dsa/tree/master/1004-max-consecutive-ones-iii) |
