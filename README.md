@@ -99,6 +99,7 @@
 | [0013-roman-to-integer](https://github.com/wani0502/dsa/tree/master/0013-roman-to-integer) |
 | [0072-edit-distance](https://github.com/wani0502/dsa/tree/master/0072-edit-distance) |
 | [0076-minimum-window-substring](https://github.com/wani0502/dsa/tree/master/0076-minimum-window-substring) |
+| [0079-word-search](https://github.com/wani0502/dsa/tree/master/0079-word-search) |
 | [0115-distinct-subsequences](https://github.com/wani0502/dsa/tree/master/0115-distinct-subsequences) |
 | [0126-word-ladder-ii](https://github.com/wani0502/dsa/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/wani0502/dsa/tree/master/0127-word-ladder) |
@@ -269,6 +270,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/wani0502/dsa/tree/master/0079-word-search) |
 | [0094-binary-tree-inorder-traversal](https://github.com/wani0502/dsa/tree/master/0094-binary-tree-inorder-traversal) |
 | [0098-validate-binary-search-tree](https://github.com/wani0502/dsa/tree/master/0098-validate-binary-search-tree) |
 | [0099-recover-binary-search-tree](https://github.com/wani0502/dsa/tree/master/0099-recover-binary-search-tree) |
@@ -327,6 +329,7 @@
 | [0063-unique-paths-ii](https://github.com/wani0502/dsa/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/wani0502/dsa/tree/master/0064-minimum-path-sum) |
 | [0078-subsets](https://github.com/wani0502/dsa/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/wani0502/dsa/tree/master/0079-word-search) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/wani0502/dsa/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/wani0502/dsa/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0118-pascals-triangle](https://github.com/wani0502/dsa/tree/master/0118-pascals-triangle) |
@@ -678,6 +681,7 @@
 |  |
 | ------- |
 | [0078-subsets](https://github.com/wani0502/dsa/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/wani0502/dsa/tree/master/0079-word-search) |
 | [0113-path-sum-ii](https://github.com/wani0502/dsa/tree/master/0113-path-sum-ii) |
 | [0126-word-ladder-ii](https://github.com/wani0502/dsa/tree/master/0126-word-ladder-ii) |
 | [0301-remove-invalid-parentheses](https://github.com/wani0502/dsa/tree/master/0301-remove-invalid-parentheses) |
@@ -794,6 +798,7 @@
 | [0054-spiral-matrix](https://github.com/wani0502/dsa/tree/master/0054-spiral-matrix) |
 | [0063-unique-paths-ii](https://github.com/wani0502/dsa/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/wani0502/dsa/tree/master/0064-minimum-path-sum) |
+| [0079-word-search](https://github.com/wani0502/dsa/tree/master/0079-word-search) |
 | [0130-surrounded-regions](https://github.com/wani0502/dsa/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/wani0502/dsa/tree/master/0200-number-of-islands) |
 | [0542-01-matrix](https://github.com/wani0502/dsa/tree/master/0542-01-matrix) |
