@@ -105,6 +105,7 @@
 | [0126-word-ladder-ii](https://github.com/wani0502/dsa/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/wani0502/dsa/tree/master/0127-word-ladder) |
 | [0151-reverse-words-in-a-string](https://github.com/wani0502/dsa/tree/master/0151-reverse-words-in-a-string) |
+| [0214-shortest-palindrome](https://github.com/wani0502/dsa/tree/master/0214-shortest-palindrome) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/wani0502/dsa/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0301-remove-invalid-parentheses](https://github.com/wani0502/dsa/tree/master/0301-remove-invalid-parentheses) |
 | [0402-remove-k-digits](https://github.com/wani0502/dsa/tree/master/0402-remove-k-digits) |
@@ -1109,6 +1110,7 @@
 ## Rolling Hash
 |  |
 | ------- |
+| [0214-shortest-palindrome](https://github.com/wani0502/dsa/tree/master/0214-shortest-palindrome) |
 | [3934-smallest-unique-subarray](https://github.com/wani0502/dsa/tree/master/3934-smallest-unique-subarray) |
 ## Suffix Array
 |  |
@@ -1117,9 +1119,26 @@
 ## Hash Function
 |  |
 | ------- |
+| [0214-shortest-palindrome](https://github.com/wani0502/dsa/tree/master/0214-shortest-palindrome) |
 | [3934-smallest-unique-subarray](https://github.com/wani0502/dsa/tree/master/3934-smallest-unique-subarray) |
 ## Data Stream
 |  |
 | ------- |
 | [0703-kth-largest-element-in-a-stream](https://github.com/wani0502/dsa/tree/master/0703-kth-largest-element-in-a-stream) |
+## String Matching
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/wani0502/dsa/tree/master/0214-shortest-palindrome) |
+## Manacher
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/wani0502/dsa/tree/master/0214-shortest-palindrome) |
+## Z Algorithm
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/wani0502/dsa/tree/master/0214-shortest-palindrome) |
+## Knuth–Morris–Pratt Algorithm
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/wani0502/dsa/tree/master/0214-shortest-palindrome) |
 <!---LeetCode Topics End-->
