@@ -61,6 +61,7 @@
 | [0189-rotate-array](https://github.com/wani0502/dsa/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/wani0502/dsa/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/wani0502/dsa/tree/master/0231-power-of-two) |
+| [0319-bulb-switcher](https://github.com/wani0502/dsa/tree/master/0319-bulb-switcher) |
 | [0342-power-of-four](https://github.com/wani0502/dsa/tree/master/0342-power-of-four) |
 | [0368-largest-divisible-subset](https://github.com/wani0502/dsa/tree/master/0368-largest-divisible-subset) |
 | [0628-maximum-product-of-three-numbers](https://github.com/wani0502/dsa/tree/master/0628-maximum-product-of-three-numbers) |
@@ -1141,4 +1142,8 @@
 |  |
 | ------- |
 | [0214-shortest-palindrome](https://github.com/wani0502/dsa/tree/master/0214-shortest-palindrome) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/wani0502/dsa/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
