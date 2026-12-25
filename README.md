@@ -13,6 +13,7 @@
 | [0126-word-ladder-ii](https://github.com/wani0502/dsa/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/wani0502/dsa/tree/master/0127-word-ladder) |
 | [0128-longest-consecutive-sequence](https://github.com/wani0502/dsa/tree/master/0128-longest-consecutive-sequence) |
+| [0139-word-break](https://github.com/wani0502/dsa/tree/master/0139-word-break) |
 | [0160-intersection-of-two-linked-lists](https://github.com/wani0502/dsa/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/wani0502/dsa/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/wani0502/dsa/tree/master/0229-majority-element-ii) |
@@ -106,6 +107,7 @@
 | [0115-distinct-subsequences](https://github.com/wani0502/dsa/tree/master/0115-distinct-subsequences) |
 | [0126-word-ladder-ii](https://github.com/wani0502/dsa/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/wani0502/dsa/tree/master/0127-word-ladder) |
+| [0139-word-break](https://github.com/wani0502/dsa/tree/master/0139-word-break) |
 | [0151-reverse-words-in-a-string](https://github.com/wani0502/dsa/tree/master/0151-reverse-words-in-a-string) |
 | [0214-shortest-palindrome](https://github.com/wani0502/dsa/tree/master/0214-shortest-palindrome) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/wani0502/dsa/tree/master/0297-serialize-and-deserialize-binary-tree) |
@@ -348,6 +350,7 @@
 | [0130-surrounded-regions](https://github.com/wani0502/dsa/tree/master/0130-surrounded-regions) |
 | [0135-candy](https://github.com/wani0502/dsa/tree/master/0135-candy) |
 | [0137-single-number-ii](https://github.com/wani0502/dsa/tree/master/0137-single-number-ii) |
+| [0139-word-break](https://github.com/wani0502/dsa/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/wani0502/dsa/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/wani0502/dsa/tree/master/0169-majority-element) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/wani0502/dsa/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
@@ -551,6 +554,7 @@
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/wani0502/dsa/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/wani0502/dsa/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/wani0502/dsa/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0139-word-break](https://github.com/wani0502/dsa/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/wani0502/dsa/tree/master/0152-maximum-product-subarray) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/wani0502/dsa/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0198-house-robber](https://github.com/wani0502/dsa/tree/master/0198-house-robber) |
@@ -908,6 +912,7 @@
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/wani0502/dsa/tree/master/0070-climbing-stairs) |
+| [0139-word-break](https://github.com/wani0502/dsa/tree/master/0139-word-break) |
 ## Knapsack Problem
 |  |
 | ------- |
@@ -1161,4 +1166,12 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/wani0502/dsa/tree/master/0319-bulb-switcher) |
+## Trie
+|  |
+| ------- |
+| [0139-word-break](https://github.com/wani0502/dsa/tree/master/0139-word-break) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/wani0502/dsa/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
