@@ -50,6 +50,7 @@
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/wani0502/dsa/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/wani0502/dsa/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3731-find-missing-elements](https://github.com/wani0502/dsa/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/wani0502/dsa/tree/master/3842-toggle-light-bulbs) |
 | [3934-smallest-unique-subarray](https://github.com/wani0502/dsa/tree/master/3934-smallest-unique-subarray) |
 ## Math
 |  |
@@ -446,6 +447,7 @@
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/wani0502/dsa/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3689-maximum-total-subarray-value-i](https://github.com/wani0502/dsa/tree/master/3689-maximum-total-subarray-value-i) |
 | [3731-find-missing-elements](https://github.com/wani0502/dsa/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/wani0502/dsa/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/wani0502/dsa/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/wani0502/dsa/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3886-sum-of-sortable-integers](https://github.com/wani0502/dsa/tree/master/3886-sum-of-sortable-integers) |
@@ -679,6 +681,7 @@
 | [3536-maximum-product-of-two-digits](https://github.com/wani0502/dsa/tree/master/3536-maximum-product-of-two-digits) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/wani0502/dsa/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3731-find-missing-elements](https://github.com/wani0502/dsa/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/wani0502/dsa/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/wani0502/dsa/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3886-sum-of-sortable-integers](https://github.com/wani0502/dsa/tree/master/3886-sum-of-sortable-integers) |
 ## Divide and Conquer
@@ -767,6 +770,7 @@
 | [2149-rearrange-array-elements-by-sign](https://github.com/wani0502/dsa/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/wani0502/dsa/tree/master/2161-partition-array-according-to-given-pivot) |
 | [3498-reverse-degree-of-a-string](https://github.com/wani0502/dsa/tree/master/3498-reverse-degree-of-a-string) |
+| [3842-toggle-light-bulbs](https://github.com/wani0502/dsa/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/wani0502/dsa/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Number Theory
 |  |
