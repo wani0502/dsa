@@ -96,6 +96,7 @@
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/wani0502/dsa/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/wani0502/dsa/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3886-sum-of-sortable-integers](https://github.com/wani0502/dsa/tree/master/3886-sum-of-sortable-integers) |
+| [3894-traffic-signal-color](https://github.com/wani0502/dsa/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
 | ------- |
@@ -146,6 +147,7 @@
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/wani0502/dsa/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/wani0502/dsa/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/wani0502/dsa/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
+| [3894-traffic-signal-color](https://github.com/wani0502/dsa/tree/master/3894-traffic-signal-color) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -772,6 +774,7 @@
 | [3498-reverse-degree-of-a-string](https://github.com/wani0502/dsa/tree/master/3498-reverse-degree-of-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/wani0502/dsa/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/wani0502/dsa/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3894-traffic-signal-color](https://github.com/wani0502/dsa/tree/master/3894-traffic-signal-color) |
 ## Number Theory
 |  |
 | ------- |
